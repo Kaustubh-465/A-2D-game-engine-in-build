@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rim World/Rim World.vcxproj" Id="4b185527-d237-4ff2-940d-43972c1de566" />
+</Solution>

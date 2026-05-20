@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+*.suo
+*.user
+*.sln.ide/
+*.VC.db
+*.VC.opendb
